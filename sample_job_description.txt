@@ -1,0 +1,5 @@
+Junior Data Analyst
+
+Required skills: Python, SQL, Excel, Pandas, NumPy, statistics, data visualization and Power BI.
+Responsibilities: clean datasets, analyse trends, prepare reports and communicate insights.
+Education: bachelor's degree or equivalent practical training.
